@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: dnd-mcp-tools
+  ai:
+    mcp:
+      server:
+        name: dnd-mcp-tools
+        version: 0.0.1
+        type: SYNC
+        protocol: STREAMABLE
+        instructions: "Provides Dungeons and Dragons utility tools."
+        annotation-scanner:
+          enabled: true
+        stdio=true:
+  main:
+    web-application-type: none
+    banner-mode: off
+logging.level:
+  root: OFF
+  org.springframework.boot: OFF
+server:
+  port: 8001
+
