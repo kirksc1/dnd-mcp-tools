@@ -1,0 +1,39 @@
+# $schema: npc.schema.json
+name: General Test
+description: A small but simple test.
+
+basic_information:
+  type: Small humanoid
+  alignment: Neutral
+  challenge_rating: 1/4 (50 XP)
+
+combat_statistics:
+  armor_class: 12 (thick skin)
+  hit_points: 8 (2d6)
+  initiative: -1 (8)
+  speed: 30 ft.
+
+ability_scores:
+  STR: 8 (-1)
+  DEX: 8 (-1)
+  CON: 10 (+0)
+  INT: 10 (+0)
+  WIS: 8 (-1)
+  CHA: 8 (-1)
+
+skills:
+  - Stealth +1
+
+senses:
+  - Passive Perception 3
+
+languages:
+  - Common
+
+traits:
+  - name: Stationary
+    description: The General Test can sit for days without moving.
+
+actions:
+  - name: Scimitar
+    description: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage, plus 2 (1d4) slashing damage if the attack roll had Advantage."

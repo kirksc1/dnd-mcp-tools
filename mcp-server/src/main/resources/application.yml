@@ -7,17 +7,15 @@ spring:
         name: dnd-mcp-tools
         version: 0.0.1
         type: SYNC
-        protocol: STREAMABLE
+        protocol: STATELESS
         instructions: "Provides Dungeons and Dragons utility tools."
         annotation-scanner:
           enabled: true
-        stdio=true:
-  main:
-    web-application-type: none
-    banner-mode: off
-logging.level:
-  root: OFF
-  org.springframework.boot: OFF
+        streamable-http:
+          mcp-endpoint: /api/mcp
+          keep-alive-interval: 30s
 server:
-  port: 8001
+  port: 8080
+dnd:
+  content-root: .
 

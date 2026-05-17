@@ -1,0 +1,39 @@
+# $schema: npc.schema.json
+name: Module Test
+description: A small but simple test.
+
+basic_information:
+  type: Small humanoid
+  alignment: Neutral
+  challenge_rating: 1/4 (50 XP)
+
+combat_statistics:
+  armor_class: 13 (thick skin)
+  hit_points: 9 (2d6+1)
+  initiative: +0 (10)
+  speed: 30 ft.
+
+ability_scores:
+  STR: 10 (+0)
+  DEX: 10 (+0)
+  CON: 8 (-1)
+  INT: 8 (-1)
+  WIS: 10 (+0)
+  CHA: 10 (+0)
+
+skills:
+  - Stealth +1
+
+senses:
+  - Passive Perception 3
+
+languages:
+  - Common
+
+traits:
+  - name: Stationary
+    description: The Module Test can sit for days without moving.
+
+actions:
+  - name: Scimitar
+    description: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage, plus 2 (1d4) slashing damage if the attack roll had Advantage."
